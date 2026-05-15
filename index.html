@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小龍的魔法書 V2</title>
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #4a4e69;
+            --accent: #9a8c98;
+            --bg: #f2e9e4;
+            --magic-gold: #d4a373;
+        }
+
+        body { font-family: "Microsoft JhengHei", sans-serif; margin: 0; background: var(--bg); color: #222; overflow-x: hidden; }
+
+        header {
+            background: rgba(74, 78, 105, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 0 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+            color: white;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo { font-size: 1.5rem; font-weight: bold; letter-spacing: 2px; }
+        .nav { display: flex; list-style: none; }
+        .dropdown { position: relative; margin-left: 20px; cursor: pointer; padding: 10px; font-weight: bold; }
+        .dropdown-content { 
+            display: none; position: absolute; background: white; 
+            min-width: 150px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); 
+            border-radius: 8px; top: 45px; right: 0;
+        }
+        .dropdown:hover .dropdown-content { display: block; }
+        .dropdown-content a { color: #333; padding: 12px; display: block; text-decoration: none; border-bottom: 1px solid #eee; font-size: 14px; }
+
+        .hero-section { padding: 40px 0; background: #fff; }
+        .swiper { width: 92%; max-width: 900px; height: 550px; border-radius: 20px; box-shadow: 0 15px 40px rgba(0,0,0,0.15); }
+        .swiper-slide { display: flex; flex-direction: column; align-items: center; justify-content: center; background: #fff; padding: 20px; box-sizing: border-box; }
+        .swiper-slide img { width: 100%; height: 80%; object-fit: contain; border-radius: 10px; }
+        .slide-title { margin-top: 15px; font-size: 1.2rem; font-weight: bold; color: var(--primary); }
+        .slide-btn { 
+            background: var(--primary); color: white; padding: 8px 20px; 
+            text-decoration: none; border-radius: 50px; margin-top: 10px; font-size: 0.9rem;
+        }
+
+        .container { max-width: 1200px; margin: 60px auto; padding: 0 20px; }
+        .section-header { text-align: center; margin-bottom: 50px; }
+        .section-header h2 { font-size: 2rem; color: var(--primary); position: relative; display: inline-block; padding-bottom: 10px; }
+        .section-header h2::after { content: ''; width: 60%; height: 4px; background: var(--magic-gold); position: absolute; bottom: 0; left: 20%; }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 25px; }
+        .card { background: white; padding: 25px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); border-top: 5px solid var(--magic-gold); transition: 0.3s; }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 12px 25px rgba(0,0,0,0.1); }
+        .tag { background: var(--primary); color: white; padding: 4px 12px; border-radius: 5px; font-size: 0.75rem; margin-bottom: 12px; display: inline-block; }
+        .card h3 { margin: 10px 0; font-size: 1.15rem; color: #333; }
+        .btn-view { display: inline-block; margin-top: 15px; color: var(--magic-gold); font-weight: bold; text-decoration: none; font-size: 0.9rem; }
+
+        footer { text-align: center; padding: 50px; background: var(--primary); color: white; margin-top: 80px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">✨ 小龍的魔法書</div>
+    <div class="nav">
+        <div class="dropdown">魔法分類 ▾
+            <div class="dropdown-content">
+                <a href="#">學科研究</a><a href="#">自主學習</a><a href="#">選修課程</a><a href="#">活動競賽</a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<section class="hero-section" data-aos="fade-up">
+    <div class="swiper">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide">
+                <img src="https://lh3.googleusercontent.com/d/1BLQp_YwzvBMQ1EGHSptBdOSrSstkpBiq" alt="自主學習-營養">
+                <div class="slide-title">自主學習：營養學報告</div>
+                <a href="https://drive.google.com/file/d/1BLQp_YwzvBMQ1EGHSptBdOSrSstkpBiq/view?usp=drivesdk" target="_blank" class="slide-btn">開啟連結</a>
+            </div>
+            <div class="swiper-slide">
+                <img src="https://lh3.googleusercontent.com/d/1fcWpFNknNp4wrdjg6S929IdsBgVj3N-G" alt="英文戲劇">
+                <div class="slide-title">英文專案：英文戲劇</div>
+                <a href="https://drive.google.com/file/d/1fcWpFNknNp4wrdjg6S929IdsBgVj3N-G/view?usp=drivesdk" target="_blank" class="slide-btn">開啟連結</a>
+            </div>
+            <div class="swiper-slide">
+                <img src="https://lh3.googleusercontent.com/d/1mii-dhymV1mSH_chrA2lDDFfxR2egHvT" alt="選修生物">
+                <div class="slide-title">選修生物 1 歷程</div>
+                <a href="https://drive.google.com/file/d/1mii-dhymV1mSH_chrA2lDDFfxR2egHvT/view?usp=drivesdk" target="_blank" class="slide-btn">開啟連結</a>
+            </div>
+            <div class="swiper-slide">
+                <img src="https://lh3.googleusercontent.com/d/1UEbTnrr8-P9m-pIaAdYPeyREqC19w5kC" alt="骨牌比賽">
+                <div class="slide-title">高二骨牌比賽紀錄</div>
+                <a href="https://drive.google.com/file/d/1UEbTnrr8-P9m-pIaAdYPeyREqC19w5kC/view?usp=drivesdk" target="_blank" class="slide-btn">開啟連結</a>
+            </div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+    </div>
+</section>
+
+<div class="container">
+    <div class="section-header" data-aos="fade-up">
+        <h2>魔法目次：學習歷程清單</h2>
+    </div>
+
+    <div class="grid">
+        <div class="card" data-aos="fade-up">
+            <span class="tag">自主學習</span>
+            <h3>自主學習：營養學</h3>
+            <a href="https://drive.google.com/file/d/1BLQp_YwzvBMQ1EGHSptBdOSrSstkpBiq/view?usp=drivesdk" target="_blank" class="btn-view">翻閱檔案 →</a>
+        </div>
+
+        <div class="card" data-aos="fade-up" data-aos-delay="100">
+            <span class="tag">語文領域</span>
+            <h3>英文作文選修</h3>
+            <a href="https://drive.google.com/file/d/1NaJC_r5gr5XfXEbxjlBdhCugFaqviG07/view?usp=drivesdk" target="_blank" class="btn-view">翻閱檔案 →</a>
+        </div>
+
+        <div class="card" data-aos="fade-up" data-aos-delay="200">
+            <span class="tag">探究實作</span>
+            <h3>物理/化學探究與實作</h3>
+            <a href="https://drive.google.com/file/d/1U5uxjaKjWM4wWr4LtL9kmISBK7syRo3r/view?usp=drivesdk" target="_blank" class="btn-view">翻閱檔案 →</a>
+        </div>
+
+        <div class="card" data-aos="fade-up">
+            <span class="tag">社會領域</span>
+            <h3>歷史校外教學紀錄</h3>
+            <a href="https://drive.google.com/file/d/1vRDUiJX49vx9UqElPHq6RVWPb95SZSqy/view?usp=drivesdk" target="_blank" class="btn-view">翻閱檔案 →</a>
+        </div>
+
+        <div class="card" data-aos="fade-up" data-aos-delay="100">
+            <span class="tag">藝術領域</span>
+            <h3>音樂課：名人介紹</h3>
+            <a href="https://drive.google.com/file/d/1dpdQnM1cmcrcEXcJj23ksrtAhAP2ykDL/view?usp=drivesdk" target="_blank" class="btn-view">翻閱檔案 →</a>
+        </div>
+
+        <div class="card" data-aos="fade-up" data-aos-delay="200">
+            <span class="tag">多元選修</span>
+            <h3>多元選修課程成果</h3>
+            <a href="https://drive.google.com/file/d/1GyFwuRrqOJsN5JCkoRA7_CP9UmWrFnSi/view?usp=drivesdk" target="_blank" class="btn-view">翻閱檔案 →</a>
+        </div>
+
+        <div class="card" data-aos="fade-up">
+            <span class="tag">校外活動</span>
+            <h3>醫學相關營隊紀錄</h3>
+            <a href="https://drive.google.com/file/d/1CNoDGUqpFgi2YYEuhn7mS9XNuI9MAnSG/view?usp=drivesdk" target="_blank" class="btn-view">翻閱檔案 →</a>
+        </div>
+
+        <div class="card" data-aos="fade-up" data-aos-delay="100">
+            <span class="tag">校園競賽</span>
+            <h3>高二骨牌大賽</h3>
+            <a href="https://drive.google.com/file/d/1UEbTnrr8-P9m-pIaAdYPeyREqC19w5kC/view?usp=drivesdk" target="_blank" class="btn-view">翻閱檔案 →</a>
+        </div>
+
+        <div class="card" data-aos="fade-up" data-aos-delay="200">
+            <span class="tag">專案實作</span>
+            <h3>蔬果加工報告</h3>
+            <a href="https://drive.google.com/file/d/1dpdQnM1cmcrcEXcJj23ksrtAhAP2ykDL/view?usp=drivesdk" target="_blank" class="btn-view">翻閱檔案 →</a>
+        </div>
+    </div>
+</div>
+
+<footer>
+    ✨ 小龍的魔法書 | 2026 學習歷程作品集 ✨<br>
+    <small>每一頁都是成長的印記</small>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+    AOS.init({ duration: 1000, once: false });
+    const swiper = new Swiper('.swiper', {
+        loop: true,
+        autoplay: { delay: 3500 },
+        pagination: { el: '.swiper-pagination', clickable: true },
+        navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' },
+    });
+</script>
+
+</body>
+</html>
